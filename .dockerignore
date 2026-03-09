@@ -1,0 +1,15 @@
+__pycache__/
+*.pyc
+*.pyo
+.env
+.env.*
+!.env.example
+.venv/
+venv/
+.git/
+.gitignore
+logs/
+*.log
+README.md
+Dockerfile
+.dockerignore
